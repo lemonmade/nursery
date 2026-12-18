@@ -1,0 +1,15 @@
+{
+  // CDN for @lemonmade/web-mcp's browser scripts, served at browser-mcp.com.
+  // Deployed by Workers Builds from `main`; the domain is a Custom Domain set
+  // in the dashboard.
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "web-mcp",
+  "main": "source/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./build/output",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+  },
+  "observability": {"enabled": true},
+}
